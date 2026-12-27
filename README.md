@@ -9,4 +9,4 @@ Two early notebooks by Frutos Kamanzi.
 
 ## Where this led
 
-These are early learning notebooks. The grid-stability and fuel-cost work here grew into what [SAANO AI Networks](https://saano-io.pages.dev/) does today: evidence-locked root cause for mobile networks, site-energy baselines, and [36 browser tools](https://saano-io.pages.dev/tools/). See the [profile](https://github.com/fkamanzi) for current builds, or try **[SectorMap](https://github.com/fkamanzi/SectorMap)**.
+These are early learning notebooks. The grid-stability and fuel-cost work here grew into what [SAANO AI Networks](https://saano-io.pages.dev/) does today: finding the next outage in networks and payments before customers notice, written root cause when one fails, site-energy baselines and [235 telecom tools](https://saano-io.pages.dev/tools/). See the [profile](https://github.com/saano-io) for current builds, or try **[SectorMap](https://github.com/saano-io/SectorMap)**.
